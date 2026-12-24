@@ -1,17 +1,7 @@
-SCOPE OF THIS LICENSE
-
-This repository is a fork of a team project (TEAM-4D1/sociefy). The license
-below applies only to the contributions authored by Wayne De Souza (GitHub:
-wdszn / waynedsz), as recorded in the git history. Contributions by other
-authors remain the property of those authors and are not licensed by this
-file.
-
-------------------------------------------------------------------------
-
 MIT + NO CLAUDE License (MITNC-1.0)
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
-Copyright (c) 2026 Wayne De Souza
+Copyright (c) 2026 Wayne De Souza and the TEAM-4D1 contributors
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
